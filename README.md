@@ -14,9 +14,11 @@
 
 ---
 
-## The engine answers one question:
+## What is this?
 
-**Given a player's exact two-card hand and one or more opponents playing from a weighted distribution of possible hands, what is each player's equity across all the ways the remaining board cards could run out?**
+The engine answers one question:
+
+**Given a player's exact two-card hand and one or more opponents playing from a weighted distribution of possible hands, what is each player's equity across all the ways the remaining board cards could be distributed?**
 
 The project has three layers:
 
@@ -53,7 +55,7 @@ The hand evaluator takes any 2–7 card hand and returns a score. A higher score
 Rather than storing a list of cards, the evaluator maintains a compact summary of the hand that updates incrementally as each card is added. This tracks rank composition and suit distribution — enough to perform the flush check and route to the correct table, without iterating over cards at evaluation time.
 
 <details>
-<summary><b>How it works — step by step</b></summary>
+<summary><b>How it works</b></summary>
 
 **Precomputed tables**
 
