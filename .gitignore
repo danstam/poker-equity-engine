@@ -1,0 +1,14 @@
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Native build outputs
+build/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
