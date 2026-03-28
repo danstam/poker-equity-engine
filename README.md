@@ -18,7 +18,7 @@
 
 The engine answers one question:
 
-**Given a player's exact two-card hand and one or more opponents playing from a weighted distribution of possible hands, what is each player's equity across all the ways the remaining board cards could be distributed?**
+**Given a player's exact two-card hand and one or more opponents playing from a weighted distribution of possible hands, what is each player's equity across all the ways the remaining board cards can be distributed?**
 
 The project has three layers:
 
